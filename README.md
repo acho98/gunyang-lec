@@ -1,3 +1,15 @@
+# 데이터 분석 (2026년 12월 · 이론 4시간 + 실습 2시간)
+
+| 구분 | 파일 |
+|---|---|
+| 이론 | `slides/202612_데이터분석_이론.pdf` |
+| 실습 1 · 타이타닉 | `labs/lab1_titanic_blank.ipynb` (정답 `lab1_titanic_solution.ipynb`) |
+| 실습 2 · Spotify | `labs/lab2_spotify_blank.ipynb` (정답 `lab2_spotify_solution.ipynb`) |
+
+실습은 구글 코랩에 `_blank.ipynb`를 올려 위에서부터 실행합니다. 데이터와 글꼴은 노트북이 내려받습니다.
+
+---
+
 # 초급 데이터 분석 과정 (5교시 · 5시간)
 
 ---
